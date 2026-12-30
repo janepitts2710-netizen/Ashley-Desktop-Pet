@@ -1,0 +1,22 @@
+# Local builds and generated previews
+*.exe
+*.pdb
+*.log
+Ashley.ico
+Ashley.png
+Ashley-v*.gif
+desk.png
+detail.png
+face.png
+poses.png
+wrists.png
+check*.png
+bin/
+obj/
+.vs/
+*.user
+*.zip
+options.xml
+options.xml.tmp
+Thumbs.db
+Desktop.ini
